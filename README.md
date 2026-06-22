@@ -42,27 +42,6 @@ An interactive, single-page portfolio with a 3D animated hero, a page-wide parti
 └── weather-news.apk           # app build (large — consider a Release)
 ```
 
-> **Note:** `weather-news.apk` (~80MB) and `weather-demo.mp4` (~19MB) exceed GitHub's 25MB web-upload limit. Host them as **GitHub Release** assets (up to 2GB each) and point the buttons in `index.html` at the release URLs, e.g.
-> `https://github.com/pugazh-atium/portfolio/releases/download/v1.0/weather-news.apk`
-
-## 🚀 Run locally
-
-No tooling needed — just open `index.html` in a browser. For the project screenshots and downloads to resolve, keep all files in the same folder. To run on a local server:
-
-```bash
-# Python
-python3 -m http.server 8000
-# then visit http://localhost:8000
-```
-
-## 🌐 Deploy (GitHub Pages)
-
-1. Push these files to a repository.
-2. **Settings → Pages → Build and deployment**: Source = *Deploy from a branch*, Branch = `main`, Folder = `/ (root)`.
-3. Your site goes live at `https://pugazhenthi-manikandan.github.io`.
-
-Or drag the folder onto [Netlify](https://app.netlify.com/) / [Vercel](https://vercel.com/) for instant hosting with no file-size friction.
-
 ## 📱 Featured projects
 
 - **Weather & News** — location-aware Flutter app pairing real-time weather with mood-matched news. → [Repo](https://github.com/pugazh-atium/WeatherApp)
